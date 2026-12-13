@@ -33,6 +33,7 @@ function syncRootPortraitPlugin(): Plugin {
 }
 
 export default defineConfig({
+  base: '/demo-2/',
   plugins: [react(), syncRootPortraitPlugin()],
   server: {
     host: '127.0.0.1',
